@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Metadata -->
+  <title>Niramay Organics | Premium Organic Jaggery from Guntakal</title>
+  <meta name="description" content="Discover Niramay Organics — premium, traditional organic jaggery crafted in Guntakal, Andhra Pradesh. Experience the purity of natural sweetness." />
+  <meta name="keywords" content="organic jaggery, traditional jaggery, Guntakal, Andhra Pradesh, Indian jaggery, Niramay Organics, pure jaggery, health sugar alternative, buy jaggery" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://niramayorganics.com" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Niramay Organics | Premium Organic Jaggery from Guntakal" />
+  <meta property="og:description" content="Discover Niramay Organics — premium, traditional jaggery crafted in Guntakal, Andhra Pradesh. Something pure is coming." />
+  <meta property="og:image" content="https://niramayorganics.com/assets/sugarcane_hero.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="Niramay Organics | Premium Jaggery from Guntakal" />
+  <meta property="twitter:description" content="Discover Niramay Organics — premium, traditional jaggery crafted in Guntakal, Andhra Pradesh. Something pure is coming." />
+  <meta property="twitter:image" content="https://niramayorganics.com/assets/sugarcane_hero.png" />
+  
+  <!-- Structured Data (JSON-LD) for Google Rich Snippets -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Niramay Organics",
+    "image": "https://niramayorganics.com/assets/sugarcane_hero.png",
+    "@id": "https://niramayorganics.com/#localbusiness",
+    "url": "https://niramayorganics.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Guntakal",
+      "addressLocality": "Guntakal",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "515801",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 15.1678,
+      "longitude": 77.3754
+    },
+    "sameAs": [
+      "https://www.instagram.com/niramayorganics_/"
+    ],
+    "description": "Niramay Organics crafts premium organic jaggery inspired by traditional farming methods, rooted in Guntakal, Andhra Pradesh, India. Experience the purity of natural sweetness."
+  }
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="film-grain"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="js-cursor"></div>
+  <div class="custom-cursor-ring" id="js-cursor-ring"></div>
+
+  <!-- Loading Overlay -->
+  <div class="loader-overlay" id="js-loader">
+    <div class="loader-brand">NIRAMAY ORGANICS</div>
+    <div class="loader-line-wrap">
+      <div class="loader-line"></div>
+    </div>
+    <div class="loader-status">Something pure is coming</div>
+  </div>
+
+  <!-- Minimal Premium Navigation -->
+  <header class="header-nav" id="js-nav">
+    <a href="#" class="logo interactive-element" id="js-logo">NIRAMAY ORGANICS</a>
+    
+    <nav class="nav-links">
+      <button data-drawer="story" class="nav-drawer-trigger interactive-element">Story</button>
+      <button data-drawer="process" class="nav-drawer-trigger interactive-element">The Process</button>
+      <button data-drawer="promise" class="nav-drawer-trigger interactive-element">Our Promise</button>
+      <button data-drawer="contact" class="nav-drawer-trigger interactive-element">Contact</button>
+    </nav>
+
+    <div style="display: flex; align-items: center; gap: 20px;">
+      <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="nav-instagram interactive-element" aria-label="Instagram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="menu-toggle interactive-element" id="js-menu-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Full-screen Overlay -->
+  <div class="mobile-nav-overlay" id="js-mobile-overlay">
+    <div class="mobile-menu-links">
+      <button data-drawer="story" class="nav-drawer-trigger mobile-nav-btn interactive-element">Story</button>
+      <button data-drawer="process" class="nav-drawer-trigger mobile-nav-btn interactive-element">The Process</button>
+      <button data-drawer="promise" class="nav-drawer-trigger mobile-nav-btn interactive-element">Our Promise</button>
+      <button data-drawer="contact" class="nav-drawer-trigger mobile-nav-btn interactive-element">Contact</button>
+      <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="interactive-element" style="font-size: 1.4rem; color: var(--caramel); margin-top: 20px; display: inline-flex; align-items: center; gap: 10px;">
+        @NIRAMAYORGANICS_
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- EDITORIAL DRAWERS (Glides in over the home page) -->
+  
+  <!-- 1. STORY DRAWER -->
+  <div class="editorial-drawer" id="drawer-story">
+    <div class="drawer-header">
+      <button class="drawer-close interactive-element" aria-label="Close Story drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+        CLOSE
+      </button>
+      <span class="drawer-brand">NIRAMAY ORGANICS</span>
+    </div>
+    
+    <div class="drawer-content">
+      <div class="drawer-body-wrap">
+        <span class="label-uppercase">Our Story</span>
+        <h2 class="drawer-title">NOT JUST SWEET.<br/>PURE.</h2>
+        <p class="drawer-lead">
+          Niramay Organics is built around a simple idea — when something comes from nature, you shouldn't have to complicate it.
+        </p>
+        <p class="drawer-text">
+          From the sugarcane fields of our region to the jaggery on your table, we believe in keeping things honest, traditional and thoughtfully made. We partner directly with our local soil in Guntakal, Andhra Pradesh, selecting only the finest sugarcane stalks.
+        </p>
+        <div class="drawer-img-container">
+          <img src="/assets/sugarcane_harvest.png" alt="Freshly harvested sugarcane" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. THE PROCESS DRAWER -->
+  <div class="editorial-drawer" id="drawer-process">
+    <div class="drawer-header">
+      <button class="drawer-close interactive-element" aria-label="Close Process drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+        CLOSE
+      </button>
+      <span class="drawer-brand">NIRAMAY ORGANICS</span>
+    </div>
+    
+    <div class="drawer-content">
+      <div class="drawer-body-wrap">
+        <span class="label-uppercase">The Journey</span>
+        <h2 class="drawer-title">FROM CANE<br/>TO JAGGERY.</h2>
+        <p class="drawer-lead">
+          Traditional craft, preserved with patience.
+        </p>
+
+        <!-- 3D sugarcane experience embedded directly in the process scroller -->
+        <div class="drawer-transformation-wrap">
+          <!-- WebGL Container for Transformation Particles -->
+          <div class="transformation-canvas-overlay" id="js-transform-canvas-container"></div>
+          
+          <div class="transformation-stage-images">
+            <img src="/assets/sugarcane_hero.png" alt="Sugarcane fields" class="transformation-stage-img active" data-stage="0" />
+            <img src="/assets/sugarcane_juice.png" alt="Fresh sugarcane juice" class="transformation-stage-img" data-stage="1" />
+            <img src="/assets/jaggery_craft.png" alt="Traditional jaggery crafting" class="transformation-stage-img" data-stage="2" />
+            <img src="/assets/jaggery_block.png" alt="Premium jaggery block" class="transformation-stage-img" data-stage="3" />
+          </div>
+
+          <div class="transformation-scroll-trigger">
+            <div class="transformation-text-block active" data-stage="0">
+              <span class="label-uppercase">01 · Sugarcane</span>
+              <h3>FROM THE FIELD</h3>
+              <p>Rooted in Guntakal's landscape, our sugarcane grows under the golden sun, absorbing the soil's rich character.</p>
+            </div>
+            
+            <div class="transformation-text-block" data-stage="1">
+              <span class="label-uppercase">02 · Extraction</span>
+              <h3>FRESHLY EXTRACTED</h3>
+              <p>Fresh stalks are crushed immediately after harvest to yield a vibrant, pure sugarcane juice filled with natural sweetness.</p>
+            </div>
+            
+            <div class="transformation-text-block" data-stage="2">
+              <span class="label-uppercase">03 · Clarification</span>
+              <h3>TRADITIONAL CRAFT</h3>
+              <p>The juice is heated slowly in open vats, hand-stirred by local craftsmen who preserve centuries-old culinary traditions.</p>
+            </div>
+            
+            <div class="transformation-text-block" data-stage="3">
+              <span class="label-uppercase">04 · Crystallization</span>
+              <h3>THE FINAL FORM</h3>
+              <p>As the syrup cools, it solidifies into golden-brown jaggery blocks, preserving all the mineral goodness of the land.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- The 4 Process Stages cards -->
+        <div class="drawer-stages-list">
+          <div class="drawer-stage-card">
+            <div class="drawer-stage-num">01</div>
+            <div class="drawer-stage-desc">
+              <h4>SOURCED</h4>
+              <p>Good jaggery begins with good sugarcane. We select only the finest stalks from our local agricultural fields.</p>
+            </div>
+          </div>
+          <div class="drawer-stage-card">
+            <div class="drawer-stage-num">02</div>
+            <div class="drawer-stage-desc">
+              <h4>EXTRACTED</h4>
+              <p>Fresh cane is transformed into its natural juice, preserving its raw minerals and pure flavor profiles.</p>
+            </div>
+          </div>
+          <div class="drawer-stage-card">
+            <div class="drawer-stage-num">03</div>
+            <div class="drawer-stage-desc">
+              <h4>CRAFTED</h4>
+              <p>Traditional methods turn the juice into rich, golden jaggery. Slowly boiled with patience, without adding artificial chemicals.</p>
+            </div>
+          </div>
+          <div class="drawer-stage-card">
+            <div class="drawer-stage-num">04</div>
+            <div class="drawer-stage-desc">
+              <h4>PACKED</h4>
+              <p>Carefully prepared for the journey to your home, retaining its rustic aesthetic and natural organic goodness.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. OUR PROMISE DRAWER -->
+  <div class="editorial-drawer" id="drawer-promise">
+    <div class="drawer-header">
+      <button class="drawer-close interactive-element" aria-label="Close Promise drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+        CLOSE
+      </button>
+      <span class="drawer-brand">NIRAMAY ORGANICS</span>
+    </div>
+    
+    <div class="drawer-content">
+      <div class="drawer-body-wrap">
+        <span class="label-uppercase">Our Philosophy</span>
+        <h2 class="drawer-title">KEEP IT<br/>PURE.</h2>
+        <p class="drawer-lead">
+          No unnecessary complexity. No need to disguise what nature already does beautifully.
+        </p>
+
+        <div class="drawer-promise-grid">
+          <div class="drawer-promise-item">
+            <span class="drawer-promise-num">01</span>
+            <h4>HONEST INGREDIENTS</h4>
+            <p>We work exclusively with single-ingredient profiles, letting the authentic, earthy taste of traditional jaggery speak for itself.</p>
+          </div>
+          <div class="drawer-promise-item">
+            <span class="drawer-promise-num">02</span>
+            <h4>THOUGHTFUL SOURCING</h4>
+            <p>Our sugarcane is grown in local regional soil, maintaining short supply lines to ensure peak freshness and support our agricultural roots.</p>
+          </div>
+          <div class="drawer-promise-item">
+            <span class="drawer-promise-num">03</span>
+            <h4>TRADITIONAL CRAFT</h4>
+            <p>We follow ancestral preparation techniques, heating the juice over moderate flame in open pans to build a rich caramel complexity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. CONTACT DRAWER -->
+  <div class="editorial-drawer" id="drawer-contact">
+    <div class="drawer-header">
+      <button class="drawer-close interactive-element" aria-label="Close Contact drawer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>
+        CLOSE
+      </button>
+      <span class="drawer-brand">NIRAMAY ORGANICS</span>
+    </div>
+    
+    <div class="drawer-content">
+      <div class="drawer-body-wrap">
+        <span class="label-uppercase">Get In Touch</span>
+        <h2 class="drawer-title">ROOTED IN<br/>GUNTAKAL.</h2>
+        <p class="drawer-lead">
+          Something pure is coming. We would love to hear from you.
+        </p>
+        
+        <div class="drawer-contact-details">
+          <div class="contact-block">
+            <h5>INSTAGRAM</h5>
+            <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="interactive-element">@niramayorganics_</a>
+          </div>
+          <div class="contact-block">
+            <h5>LOCATION</h5>
+            <p>Guntakal, Anantapur District,<br/>Andhra Pradesh, India</p>
+          </div>
+          <div class="contact-block">
+            <h5>EMAIL</h5>
+            <p style="opacity: 0.6;">hello@niramayorganics.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN SCROLL WRAPPER (Teaser Homepage) -->
+  <main id="js-scroll-container">
+
+    <!-- SECTION 1: HERO SECTION (Refined for high contrast and readability) -->
+    <section class="hero-section" id="hero">
+      <div class="hero-background-image" id="js-hero-bg"></div>
+      <div class="hero-overlay"></div> <!-- Readability contrast mask -->
+      
+      <!-- WebGL Canvas for 3D Jaggery -->
+      <div class="webgl-container" id="js-hero-canvas-container"></div>
+      
+      <div class="hero-content">
+        <span class="label-uppercase" style="color: var(--caramel); margin-bottom: 1.5rem;">Organic Jaggery</span>
+        <h1 class="hero-title">THE SWEETNESS<br/>OF SOMETHING<br/>PURE.</h1>
+        <p class="hero-subtitle">Organic jaggery, rooted in the land around Guntakal.</p>
+        <div class="hero-ctas">
+          <button class="btn-primary interactive-element" id="js-coming-soon-btn">Coming Soon</button>
+          <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="btn-secondary interactive-element">
+            Follow Our Journey
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-location">Guntakal · Andhra Pradesh</div>
+      <div class="hero-scroll-indicator interactive-element" id="js-scroll-down">
+        DISCOVER <span></span>
+      </div>
+    </section>
+
+    <div class="sugarcane-divider">
+      <svg viewBox="0 0 1200 60" width="100%" height="60" preserveAspectRatio="none" class="sugarcane-svg">
+        <defs>
+          <linearGradient id="cane-cylinder-1" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#3D4B29" />
+            <stop offset="30%" stop-color="#708C4A" />
+            <stop offset="50%" stop-color="#8BB05C" />
+            <stop offset="70%" stop-color="#708C4A" />
+            <stop offset="100%" stop-color="#3D4B29" />
+          </linearGradient>
+          <linearGradient id="cane-joint-1" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4E2B1F" />
+            <stop offset="50%" stop-color="#A15B32" />
+            <stop offset="100%" stop-color="#4E2B1F" />
+          </linearGradient>
+          <radialGradient id="juice-glow-1" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#F4EBDD" stop-opacity="1" />
+            <stop offset="40%" stop-color="#B86A2D" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="#B86A2D" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle cx="600" cy="30" r="12" fill="url(#juice-glow-1)" class="cane-glow" style="transform-origin: 600px 30px; opacity: 0; transform: scale(0);" />
+        <path d="M600 30 Q605 45 600 50 Q595 45 600 30 Z" fill="#B86A2D" class="cane-droplet" style="transform-origin: 600px 30px; opacity: 0; transform: translateY(-10px);" />
+        <g class="cane-left" style="transform-origin: 0px 30px;">
+          <rect x="0" y="20" width="180" height="20" fill="url(#cane-cylinder-1)" rx="2" />
+          <rect x="183" y="20" width="180" height="20" fill="url(#cane-cylinder-1)" rx="2" />
+          <rect x="366" y="20" width="230" height="20" fill="url(#cane-cylinder-1)" rx="2" />
+          <rect x="180" y="19" width="3" height="22" fill="url(#cane-joint-1)" rx="1" />
+          <rect x="363" y="19" width="3" height="22" fill="url(#cane-joint-1)" rx="1" />
+          <path d="M181 20 C175 12 160 8 150 10 C162 14 170 18 181 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M364 20 C355 10 338 6 325 8 C340 13 350 17 364 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+        <g class="cane-right" style="transform-origin: 1200px 30px;">
+          <rect x="604" y="20" width="230" height="20" fill="url(#cane-cylinder-1)" rx="2" />
+          <rect x="837" y="20" width="180" height="20" fill="url(#cane-cylinder-1)" rx="2" />
+          <rect x="1020" y="20" width="180" height="20" fill="url(#cane-cylinder-1)" rx="2" />
+          <rect x="834" y="19" width="3" height="22" fill="url(#cane-joint-1)" rx="1" />
+          <rect x="1017" y="19" width="3" height="22" fill="url(#cane-joint-1)" rx="1" />
+          <path d="M835 20 C845 12 860 8 870 10 C858 14 850 18 835 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M1018 20 C1027 10 1044 6 1057 8 C1042 13 1032 17 1018 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- SECTION 2: PRODUCT REVEAL (Dark Charcoal Section) -->
+    <section class="reveal-section dark-section" id="reveal">
+      <div class="reveal-webgl-bg" id="js-reveal-canvas-container"></div>
+      <div class="reveal-silhouette-fallback"></div>
+      <img src="/assets/package_reveal.png" alt="Premium packaging silhouette" class="reveal-silhouette-img" />
+
+      <div class="reveal-content">
+        <span class="label-uppercase" style="color: var(--caramel);">The Reveal</span>
+        <h2 class="reveal-title">SOMETHING<br/>PURE IS COMING.</h2>
+        <p class="reveal-subtitle">
+          Grown with patience.<br/>Made with purpose.
+        </p>
+        <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="btn-secondary interactive-element">
+          Follow The Launch
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <div class="sugarcane-divider">
+      <svg viewBox="0 0 1200 60" width="100%" height="60" preserveAspectRatio="none" class="sugarcane-svg">
+        <defs>
+          <linearGradient id="cane-cylinder-2" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#3D4B29" />
+            <stop offset="30%" stop-color="#708C4A" />
+            <stop offset="50%" stop-color="#8BB05C" />
+            <stop offset="70%" stop-color="#708C4A" />
+            <stop offset="100%" stop-color="#3D4B29" />
+          </linearGradient>
+          <linearGradient id="cane-joint-2" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4E2B1F" />
+            <stop offset="50%" stop-color="#A15B32" />
+            <stop offset="100%" stop-color="#4E2B1F" />
+          </linearGradient>
+          <radialGradient id="juice-glow-2" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#F4EBDD" stop-opacity="1" />
+            <stop offset="40%" stop-color="#B86A2D" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="#B86A2D" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle cx="600" cy="30" r="12" fill="url(#juice-glow-2)" class="cane-glow" style="transform-origin: 600px 30px; opacity: 0; transform: scale(0);" />
+        <path d="M600 30 Q605 45 600 50 Q595 45 600 30 Z" fill="#B86A2D" class="cane-droplet" style="transform-origin: 600px 30px; opacity: 0; transform: translateY(-10px);" />
+        <g class="cane-left" style="transform-origin: 0px 30px;">
+          <rect x="0" y="20" width="180" height="20" fill="url(#cane-cylinder-2)" rx="2" />
+          <rect x="183" y="20" width="180" height="20" fill="url(#cane-cylinder-2)" rx="2" />
+          <rect x="366" y="20" width="230" height="20" fill="url(#cane-cylinder-2)" rx="2" />
+          <rect x="180" y="19" width="3" height="22" fill="url(#cane-joint-2)" rx="1" />
+          <rect x="363" y="19" width="3" height="22" fill="url(#cane-joint-2)" rx="1" />
+          <path d="M181 20 C175 12 160 8 150 10 C162 14 170 18 181 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M364 20 C355 10 338 6 325 8 C340 13 350 17 364 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+        <g class="cane-right" style="transform-origin: 1200px 30px;">
+          <rect x="604" y="20" width="230" height="20" fill="url(#cane-cylinder-2)" rx="2" />
+          <rect x="837" y="20" width="180" height="20" fill="url(#cane-cylinder-2)" rx="2" />
+          <rect x="1020" y="20" width="180" height="20" fill="url(#cane-cylinder-2)" rx="2" />
+          <rect x="834" y="19" width="3" height="22" fill="url(#cane-joint-2)" rx="1" />
+          <rect x="1017" y="19" width="3" height="22" fill="url(#cane-joint-2)" rx="1" />
+          <path d="M835 20 C845 12 860 8 870 10 C858 14 850 18 835 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M1018 20 C1027 10 1044 6 1057 8 C1042 13 1032 17 1018 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- SECTION 3: GUNTAKAL REGION -->
+    <section class="location-section" id="location">
+      <div class="location-layout">
+        <div class="location-text">
+          <span class="label-uppercase">Geography</span>
+          <h2 class="location-title">ROOTED IN<br/>GUNTAKAL.</h2>
+          <p class="location-body">
+            From Guntakal, Andhra Pradesh — a brand inspired by the land, the people and the simple goodness of traditional food.
+          </p>
+          <p style="opacity: 0.8; font-size: 1.05rem; line-height: 1.8;">
+            Our region's climate and heritage of cultivation lay the groundwork for a rich, aromatic sugarcane, which we craft into jaggery.
+          </p>
+        </div>
+        
+        <div class="location-visual-container">
+          <canvas class="topographic-canvas" id="js-topo-canvas"></canvas>
+          <img src="/assets/topographic_map.png" alt="Topographic lines background" class="location-map-fallback" />
+          <div class="location-map-labels">
+            <div class="map-label map-label-guntakal">Guntakal</div>
+            <div class="map-label map-label-table">Your Table</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sugarcane-divider">
+      <svg viewBox="0 0 1200 60" width="100%" height="60" preserveAspectRatio="none" class="sugarcane-svg">
+        <defs>
+          <linearGradient id="cane-cylinder-3" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#3D4B29" />
+            <stop offset="30%" stop-color="#708C4A" />
+            <stop offset="50%" stop-color="#8BB05C" />
+            <stop offset="70%" stop-color="#708C4A" />
+            <stop offset="100%" stop-color="#3D4B29" />
+          </linearGradient>
+          <linearGradient id="cane-joint-3" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4E2B1F" />
+            <stop offset="50%" stop-color="#A15B32" />
+            <stop offset="100%" stop-color="#4E2B1F" />
+          </linearGradient>
+          <radialGradient id="juice-glow-3" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#F4EBDD" stop-opacity="1" />
+            <stop offset="40%" stop-color="#B86A2D" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="#B86A2D" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle cx="600" cy="30" r="12" fill="url(#juice-glow-3)" class="cane-glow" style="transform-origin: 600px 30px; opacity: 0; transform: scale(0);" />
+        <path d="M600 30 Q605 45 600 50 Q595 45 600 30 Z" fill="#B86A2D" class="cane-droplet" style="transform-origin: 600px 30px; opacity: 0; transform: translateY(-10px);" />
+        <g class="cane-left" style="transform-origin: 0px 30px;">
+          <rect x="0" y="20" width="180" height="20" fill="url(#cane-cylinder-3)" rx="2" />
+          <rect x="183" y="20" width="180" height="20" fill="url(#cane-cylinder-3)" rx="2" />
+          <rect x="366" y="20" width="230" height="20" fill="url(#cane-cylinder-3)" rx="2" />
+          <rect x="180" y="19" width="3" height="22" fill="url(#cane-joint-3)" rx="1" />
+          <rect x="363" y="19" width="3" height="22" fill="url(#cane-joint-3)" rx="1" />
+          <path d="M181 20 C175 12 160 8 150 10 C162 14 170 18 181 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M364 20 C355 10 338 6 325 8 C340 13 350 17 364 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+        <g class="cane-right" style="transform-origin: 1200px 30px;">
+          <rect x="604" y="20" width="230" height="20" fill="url(#cane-cylinder-3)" rx="2" />
+          <rect x="837" y="20" width="180" height="20" fill="url(#cane-cylinder-3)" rx="2" />
+          <rect x="1020" y="20" width="180" height="20" fill="url(#cane-cylinder-3)" rx="2" />
+          <rect x="834" y="19" width="3" height="22" fill="url(#cane-joint-3)" rx="1" />
+          <rect x="1017" y="19" width="3" height="22" fill="url(#cane-joint-3)" rx="1" />
+          <path d="M835 20 C845 12 860 8 870 10 C858 14 850 18 835 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M1018 20 C1027 10 1044 6 1057 8 C1042 13 1032 17 1018 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- SECTION 4: INSTAGRAM / COMMUNITY -->
+    <section class="instagram-section" id="instagram">
+      <div class="instagram-header">
+        <span class="label-uppercase">Community</span>
+        <h2 class="instagram-title">COME SEE<br/>WHAT'S NEXT.</h2>
+        <p class="instagram-subtitle">We're just getting started.</p>
+      </div>
+
+      <div class="instagram-grid">
+        <div class="instagram-card">
+          <img src="/assets/sugarcane_hero.png" alt="Instagram sugarcane photo" />
+          <div class="instagram-overlay">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-card">
+          <img src="/assets/sugarcane_harvest.png" alt="Instagram harvest photo" />
+          <div class="instagram-overlay">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-card">
+          <img src="/assets/jaggery_craft.png" alt="Instagram crafting photo" />
+          <div class="instagram-overlay">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </div>
+        </div>
+        <div class="instagram-card">
+          <img src="/assets/jaggery_block.png" alt="Instagram jaggery photo" />
+          <div class="instagram-overlay">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="instagram-cta-wrap">
+        <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="btn-primary interactive-element">
+          @niramayorganics_ · Follow on Instagram
+        </a>
+      </div>
+    </section>
+
+    <div class="sugarcane-divider">
+      <svg viewBox="0 0 1200 60" width="100%" height="60" preserveAspectRatio="none" class="sugarcane-svg">
+        <defs>
+          <linearGradient id="cane-cylinder-4" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#3D4B29" />
+            <stop offset="30%" stop-color="#708C4A" />
+            <stop offset="50%" stop-color="#8BB05C" />
+            <stop offset="70%" stop-color="#708C4A" />
+            <stop offset="100%" stop-color="#3D4B29" />
+          </linearGradient>
+          <linearGradient id="cane-joint-4" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4E2B1F" />
+            <stop offset="50%" stop-color="#A15B32" />
+            <stop offset="100%" stop-color="#4E2B1F" />
+          </linearGradient>
+          <radialGradient id="juice-glow-4" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#F4EBDD" stop-opacity="1" />
+            <stop offset="40%" stop-color="#B86A2D" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="#B86A2D" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle cx="600" cy="30" r="12" fill="url(#juice-glow-4)" class="cane-glow" style="transform-origin: 600px 30px; opacity: 0; transform: scale(0);" />
+        <path d="M600 30 Q605 45 600 50 Q595 45 600 30 Z" fill="#B86A2D" class="cane-droplet" style="transform-origin: 600px 30px; opacity: 0; transform: translateY(-10px);" />
+        <g class="cane-left" style="transform-origin: 0px 30px;">
+          <rect x="0" y="20" width="180" height="20" fill="url(#cane-cylinder-4)" rx="2" />
+          <rect x="183" y="20" width="180" height="20" fill="url(#cane-cylinder-4)" rx="2" />
+          <rect x="366" y="20" width="230" height="20" fill="url(#cane-cylinder-4)" rx="2" />
+          <rect x="180" y="19" width="3" height="22" fill="url(#cane-joint-4)" rx="1" />
+          <rect x="363" y="19" width="3" height="22" fill="url(#cane-joint-4)" rx="1" />
+          <path d="M181 20 C175 12 160 8 150 10 C162 14 170 18 181 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M364 20 C355 10 338 6 325 8 C340 13 350 17 364 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+        <g class="cane-right" style="transform-origin: 1200px 30px;">
+          <rect x="604" y="20" width="230" height="20" fill="url(#cane-cylinder-4)" rx="2" />
+          <rect x="837" y="20" width="180" height="20" fill="url(#cane-cylinder-4)" rx="2" />
+          <rect x="1020" y="20" width="180" height="20" fill="url(#cane-cylinder-4)" rx="2" />
+          <rect x="834" y="19" width="3" height="22" fill="url(#cane-joint-4)" rx="1" />
+          <rect x="1017" y="19" width="3" height="22" fill="url(#cane-joint-4)" rx="1" />
+          <path d="M835 20 C845 12 860 8 870 10 C858 14 850 18 835 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M1018 20 C1027 10 1044 6 1057 8 C1042 13 1032 17 1018 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- SECTION 5: COMING SOON closing (Dark Earth Section) -->
+    <section class="closing-section dark-section" id="teaser-closing">
+      <span class="label-uppercase" style="color: var(--caramel);">Niramay Organics</span>
+      <h2 class="closing-title">PURE<br/>IS COMING.</h2>
+      <p class="closing-sub">Guntakal, Andhra Pradesh</p>
+      
+      <a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="btn-primary interactive-element" style="background-color: var(--warm-cream); color: var(--deep-earth); border-color: var(--warm-cream);">
+        Follow the Journey
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--deep-earth);">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+    </section>
+
+    <div class="sugarcane-divider">
+      <svg viewBox="0 0 1200 60" width="100%" height="60" preserveAspectRatio="none" class="sugarcane-svg">
+        <defs>
+          <linearGradient id="cane-cylinder-5" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#3D4B29" />
+            <stop offset="30%" stop-color="#708C4A" />
+            <stop offset="50%" stop-color="#8BB05C" />
+            <stop offset="70%" stop-color="#708C4A" />
+            <stop offset="100%" stop-color="#3D4B29" />
+          </linearGradient>
+          <linearGradient id="cane-joint-5" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4E2B1F" />
+            <stop offset="50%" stop-color="#A15B32" />
+            <stop offset="100%" stop-color="#4E2B1F" />
+          </linearGradient>
+          <radialGradient id="juice-glow-5" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#F4EBDD" stop-opacity="1" />
+            <stop offset="40%" stop-color="#B86A2D" stop-opacity="0.8" />
+            <stop offset="100%" stop-color="#B86A2D" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <circle cx="600" cy="30" r="12" fill="url(#juice-glow-5)" class="cane-glow" style="transform-origin: 600px 30px; opacity: 0; transform: scale(0);" />
+        <path d="M600 30 Q605 45 600 50 Q595 45 600 30 Z" fill="#B86A2D" class="cane-droplet" style="transform-origin: 600px 30px; opacity: 0; transform: translateY(-10px);" />
+        <g class="cane-left" style="transform-origin: 0px 30px;">
+          <rect x="0" y="20" width="180" height="20" fill="url(#cane-cylinder-5)" rx="2" />
+          <rect x="183" y="20" width="180" height="20" fill="url(#cane-cylinder-5)" rx="2" />
+          <rect x="366" y="20" width="230" height="20" fill="url(#cane-cylinder-5)" rx="2" />
+          <rect x="180" y="19" width="3" height="22" fill="url(#cane-joint-5)" rx="1" />
+          <rect x="363" y="19" width="3" height="22" fill="url(#cane-joint-5)" rx="1" />
+          <path d="M181 20 C175 12 160 8 150 10 C162 14 170 18 181 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M364 20 C355 10 338 6 325 8 C340 13 350 17 364 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+        <g class="cane-right" style="transform-origin: 1200px 30px;">
+          <rect x="604" y="20" width="230" height="20" fill="url(#cane-cylinder-5)" rx="2" />
+          <rect x="837" y="20" width="180" height="20" fill="url(#cane-cylinder-5)" rx="2" />
+          <rect x="1020" y="20" width="180" height="20" fill="url(#cane-cylinder-5)" rx="2" />
+          <rect x="834" y="19" width="3" height="22" fill="url(#cane-joint-5)" rx="1" />
+          <rect x="1017" y="19" width="3" height="22" fill="url(#cane-joint-5)" rx="1" />
+          <path d="M835 20 C845 12 860 8 870 10 C858 14 850 18 835 20 Z" fill="#53663A" opacity="0.8"/>
+          <path d="M1018 20 C1027 10 1044 6 1057 8 C1042 13 1032 17 1018 20 Z" fill="#485a32" opacity="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>NIRAMAY ORGANICS</h2>
+          <p>Organic Jaggery rooted in the land around Guntakal, Andhra Pradesh. Crafting pure, traditional foods for modern luxury.</p>
+        </div>
+        <div>
+          <h3 class="footer-column-title">Explore</h3>
+          <ul class="footer-links">
+            <li><button data-drawer="story" class="nav-drawer-trigger footer-btn interactive-element">Story</button></li>
+            <li><button data-drawer="process" class="nav-drawer-trigger footer-btn interactive-element">Process</button></li>
+            <li><button data-drawer="promise" class="nav-drawer-trigger footer-btn interactive-element">Our Promise</button></li>
+            <li><button data-drawer="contact" class="nav-drawer-trigger footer-btn interactive-element">Contact</button></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-column-title">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/niramayorganics_/" target="_blank" rel="noopener noreferrer" class="interactive-element">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>© 2026 Niramay Organics. All rights reserved.</p>
+        <p>Guntakal, Andhra Pradesh, India</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Scripts -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
