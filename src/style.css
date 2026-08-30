@@ -33,8 +33,11 @@ html, body {
 }
 
 /* Page lock when drawer/menu open */
+html.scroll-lock,
 body.scroll-lock {
   overflow: hidden !important;
+  height: 100vh !important;
+  touch-action: none;
 }
 
 /* Film Grain Overlay */
@@ -279,7 +282,7 @@ h1, h2, h3, h4, h5 {
   left: 0;
   width: 100%;
   height: var(--nav-height);
-  z-index: 1000;
+  z-index: 1200;
   display: flex;
   justify-content: space-between;
   align-items: center;

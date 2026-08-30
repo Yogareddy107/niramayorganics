@@ -63,10 +63,11 @@ document.addEventListener('DOMContentLoaded', () => {
 // Smooth Scrolling Setup
 function initSmoothScroll() {
   lenis = new Lenis({
-    duration: 1.2,
+    duration: 0.9,
     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
     smoothWheel: true,
-    touchMultiplier: 2,
+    wheelMultiplier: 1.3,
+    touchMultiplier: 1.8,
     infinite: false,
   });
 
@@ -168,9 +169,11 @@ function initMobileMenu() {
     mobileOverlay.classList.toggle('open', isOpen);
     
     if (isOpen) {
+      document.documentElement.classList.add('scroll-lock');
       document.body.classList.add('scroll-lock');
       if (lenis) lenis.stop();
     } else {
+      document.documentElement.classList.remove('scroll-lock');
       document.body.classList.remove('scroll-lock');
       if (lenis) lenis.start();
     }
@@ -233,6 +236,7 @@ function openDrawer(drawerId) {
   }
 
   activeDrawer = drawer;
+  document.documentElement.classList.add('scroll-lock');
   document.body.classList.add('scroll-lock');
   if (lenis) lenis.stop();
 
@@ -279,6 +283,7 @@ function closeActiveDrawer(callback = null) {
     duration: 0.55,
     ease: 'power3.in',
     onComplete: () => {
+      document.documentElement.classList.remove('scroll-lock');
       document.body.classList.remove('scroll-lock');
       if (lenis) lenis.start();
       
